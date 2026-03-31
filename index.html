@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>裝潢自行發包 20 大注意事項</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0d1b2a;
+    --navy2: #1b2d3f;
+    --navy3: #243447;
+    --blue: #1e4d7b;
+    --blue-light: #2e6da4;
+    --orange: #e8620a;
+    --orange-light: #f47c2a;
+    --amber: #f5a623;
+    --cream: #faf7f2;
+    --cream2: #f2ede4;
+    --text: #1a1a2e;
+    --text-light: #4a5568;
+    --card-bg: #ffffff;
+    --border: #ddd8ce;
+    --warn-bg: #fff4ed;
+    --warn-border: #e8620a;
+    --section-gap: 6rem;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Noto Sans TC', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--navy);
+    border-bottom: 3px solid var(--orange);
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    gap: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  nav::-webkit-scrollbar { display: none; }
+  .nav-logo {
+    font-family: 'Noto Serif TC', serif;
+    font-weight: 900;
+    font-size: 1rem;
+    color: var(--amber);
+    white-space: nowrap;
+    padding: 1rem 1.5rem 1rem 0;
+    border-right: 1px solid rgba(255,255,255,0.15);
+    margin-right: 0.5rem;
+    letter-spacing: 0.05em;
+  }
+  nav a {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    font-size: 0.8rem;
+    padding: 1rem 0.9rem;
+    white-space: nowrap;
+    transition: color 0.2s, background 0.2s;
+    letter-spacing: 0.03em;
+  }
+  nav a:hover { color: var(--amber); background: rgba(255,255,255,0.05); }
+
+  /* ─── HERO ─── */
+  .hero {
+    background: var(--navy);
+    color: white;
+    padding: 5rem 2rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 40px,
+      rgba(255,255,255,0.015) 40px,
+      rgba(255,255,255,0.015) 41px
+    );
+  }
+  .hero-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: var(--orange);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    padding: 0.35rem 1rem;
+    border-radius: 2px;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+  }
+  .hero h1 {
+    font-family: 'Noto Serif TC', serif;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    letter-spacing: -0.01em;
+  }
+  .hero h1 span { color: var(--amber); }
+  .hero-sub {
+    font-size: 1.05rem;
+    color: rgba(255,255,255,0.65);
+    max-width: 580px;
+    margin-bottom: 2.5rem;
+    line-height: 1.8;
+  }
+  .hero-stats {
+    display: flex;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+  }
+  .hero-stat { border-left: 3px solid var(--orange); padding-left: 1rem; }
+  .hero-stat .num {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: var(--amber);
+    line-height: 1;
+  }
+  .hero-stat .label { font-size: 0.8rem; color: rgba(255,255,255,0.5); margin-top: 0.25rem; }
+
+  /* ─── MAIN LAYOUT ─── */
+  main { max-width: 1100px; margin: 0 auto; padding: 4rem 2rem; }
+
+  /* ─── SECTION ─── */
+  .section {
+    margin-bottom: var(--section-gap);
+    scroll-margin-top: 60px;
+  }
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.2rem;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-num {
+    background: var(--navy);
+    color: var(--amber);
+    font-family: 'Noto Serif TC', serif;
+    font-size: 1.1rem;
+    font-weight: 900;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .section-title {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: var(--navy);
+    letter-spacing: 0.02em;
+  }
+  .section-title span {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--text-light);
+    margin-left: 0.8rem;
+    font-family: 'Noto Sans TC', sans-serif;
+  }
+
+  /* ─── SVG ILLUSTRATIONS ROW ─── */
+  .illus-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem;
+    margin-bottom: 2.5rem;
+  }
+  .illus-card {
+    background: var(--navy);
+    border-radius: 12px;
+    padding: 1.5rem 1rem 1.2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+  .illus-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(13,27,42,0.25);
+  }
+  .illus-card svg { width: 80px; height: 80px; }
+  .illus-label {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.65);
+    text-align: center;
+    letter-spacing: 0.05em;
+    font-weight: 500;
+  }
+
+  /* ─── CARDS ─── */
+  .cards { display: flex; flex-direction: column; gap: 1.5rem; }
+  .card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    transition: box-shadow 0.25s, transform 0.25s;
+  }
+  .card:hover {
+    box-shadow: 0 8px 28px rgba(13,27,42,0.1);
+    transform: translateY(-2px);
+  }
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.2rem 1.5rem;
+    border-bottom: 1px solid var(--border);
+    background: var(--cream2);
+  }
+  .card-num {
+    background: var(--blue);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
+  .card-title {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .card-body { padding: 1.4rem 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
+  .reason-block { }
+  .reason-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--blue-light);
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+  }
+  .reason-text { font-size: 0.9rem; color: var(--text-light); line-height: 1.75; }
+  .warn-block {
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn-border);
+    border-radius: 0 8px 8px 0;
+    padding: 0.9rem 1.1rem;
+  }
+  .warn-label {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--orange);
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+  }
+  .warn-label::before { content: '⚠'; font-size: 0.85rem; }
+  .warn-text { font-size: 0.88rem; color: #7a3010; line-height: 1.75; }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--navy);
+    color: rgba(255,255,255,0.45);
+    text-align: center;
+    padding: 2.5rem 1rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+    border-top: 3px solid var(--orange);
+  }
+  footer strong { color: var(--amber); }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 680px) {
+    .illus-row { grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
+    .illus-card { padding: 1rem 0.5rem 0.8rem; }
+    .illus-card svg { width: 56px; height: 56px; }
+    .illus-label { font-size: 0.68rem; }
+    .hero h1 { font-size: 1.9rem; }
+    .hero-stats { gap: 1.5rem; }
+    .section-title { font-size: 1.3rem; }
+    nav a { font-size: 0.72rem; padding: 0.85rem 0.7rem; }
+  }
+
+  /* ─── SCROLL ANIMATION ─── */
+  .section { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .section.visible { opacity: 1; transform: none; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">自行發包指南</div>
+  <a href="#s1">一、事前準備</a>
+  <a href="#s2">二、找工班</a>
+  <a href="#s3">三、合約簽訂</a>
+  <a href="#s4">四、付款策略</a>
+  <a href="#s5">五、工程管理</a>
+  <a href="#s6">六、建材驗收</a>
+  <a href="#s7">七、收尾保障</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">2026 最新整理</div>
+    <h1>裝潢自行發包<br><span>20 大注意事項</span></h1>
+    <p class="hero-sub">從事前評估到完工保固，涵蓋每一個關鍵環節的原因說明與真實雷點，幫助你省錢又省心地完成裝潢。</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">20</div><div class="label">核心注意事項</div></div>
+      <div class="hero-stat"><div class="num">7</div><div class="label">關鍵章節</div></div>
+      <div class="hero-stat"><div class="num">30%</div><div class="label">可節省費用上限</div></div>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- ══════════════════════════════════════════
+     第一章：事前準備篇
+═══════════════════════════════════════════ -->
+<section class="section" id="s1">
+  <div class="section-header">
+    <div class="section-num">一</div>
+    <div class="section-title">事前準備篇<span>4 個注意事項</span></div>
+  </div>
+
+  <!-- SVG Row -->
+  <div class="illus-row">
+    <!-- SVG 1: 自我評估 天秤 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- balance stand -->
+        <rect x="39" y="20" width="2" height="38" fill="#f5a623" rx="1"/>
+        <rect x="28" y="56" width="24" height="3" fill="#f5a623" rx="1.5"/>
+        <!-- beam -->
+        <rect x="22" y="30" width="36" height="2.5" fill="#2e6da4" rx="1.25"/>
+        <!-- left pan -->
+        <line x1="23" y1="32" x2="17" y2="42" stroke="#7aadda" stroke-width="1.5"/>
+        <path d="M11 42 Q17 45 23 42" stroke="#7aadda" stroke-width="1.5" fill="none"/>
+        <!-- right pan (lower) -->
+        <line x1="57" y1="32" x2="63" y2="44" stroke="#e8620a" stroke-width="1.5"/>
+        <path d="M57 44 Q63 47 69 44" stroke="#e8620a" stroke-width="1.5" fill="none"/>
+        <!-- check on left -->
+        <text x="14" y="41" fill="#7aadda" font-size="7" font-family="sans-serif">✓</text>
+        <!-- x on right -->
+        <text x="60" y="43" fill="#e8620a" font-size="7" font-family="sans-serif">?</text>
+      </svg>
+      <div class="illus-label">能力評估</div>
+    </div>
+    <!-- SVG 2: 需求清單 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- clipboard -->
+        <rect x="20" y="22" width="40" height="48" rx="4" fill="#243447" stroke="#2e6da4" stroke-width="1.5"/>
+        <rect x="32" y="18" width="16" height="8" rx="2" fill="#1b2d3f" stroke="#2e6da4" stroke-width="1.5"/>
+        <!-- lines -->
+        <rect x="27" y="34" width="5" height="5" rx="1" fill="#f5a623"/>
+        <rect x="35" y="35" width="16" height="3" rx="1.5" fill="#7aadda"/>
+        <rect x="27" y="44" width="5" height="5" rx="1" fill="#f5a623"/>
+        <rect x="35" y="45" width="12" height="3" rx="1.5" fill="#7aadda"/>
+        <rect x="27" y="54" width="5" height="5" rx="1" fill="#e8620a"/>
+        <rect x="35" y="55" width="18" height="3" rx="1.5" fill="rgba(255,255,255,0.3)"/>
+        <!-- check marks -->
+        <polyline points="28,36.5 30,38.5 32,35" stroke="white" stroke-width="1.5" fill="none"/>
+        <polyline points="28,46.5 30,48.5 32,45" stroke="white" stroke-width="1.5" fill="none"/>
+      </svg>
+      <div class="illus-label">需求清單</div>
+    </div>
+    <!-- SVG 3: 裝修許可 文件 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- building -->
+        <rect x="22" y="38" width="36" height="28" rx="2" fill="#243447" stroke="#2e6da4" stroke-width="1.5"/>
+        <polygon points="20,40 40,20 60,40" fill="#1b2d3f" stroke="#2e6da4" stroke-width="1.5"/>
+        <!-- flag -->
+        <rect x="38" y="14" width="1.5" height="10" fill="#f5a623"/>
+        <polygon points="39.5,14 46,17 39.5,20" fill="#e8620a"/>
+        <!-- windows -->
+        <rect x="29" y="44" width="7" height="7" rx="1" fill="#7aadda" opacity="0.7"/>
+        <rect x="44" y="44" width="7" height="7" rx="1" fill="#7aadda" opacity="0.7"/>
+        <!-- door -->
+        <rect x="35" y="53" width="10" height="13" rx="1" fill="#f5a623" opacity="0.6"/>
+        <!-- stamp -->
+        <circle cx="56" cy="56" r="9" fill="#e8620a"/>
+        <text x="51.5" y="60" fill="white" font-size="8" font-weight="bold" font-family="sans-serif">許可</text>
+      </svg>
+      <div class="illus-label">裝修許可申請</div>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.01</span><span class="card-title">先做自我能力評估，確認是否適合自行發包</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">自行發包等於自己擔任「工地主任」，需具備基本工程知識、充足時間與溝通能力。工程出問題沒有設計師或統包幫你協調，一切責任自己扛。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">以為「自行發包只是省設計費」，卻忽略自己要扛起工程管理、品質控制、進度協調的全部責任。工班出問題各自互推，最後花更多時間金錢善後，反而比找設計師更貴。上班族時間不夠、無法頻繁到現場，是最常見的失敗原因。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.02</span><span class="card-title">明確列出需求清單，把「想要什麼」具體化</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">需求不清楚就開始動工，會導致中途大量追加或反覆修改。建議用照片蒐集喜歡的風格，具體到材質、顏色、尺寸都要說清楚，交給工班才有依據。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">用「我要有質感」、「北歐風」等模糊描述交給工班，完工後說「這不是我要的」。美感是主觀的，無法要求工班重做；只有尺寸錯誤、材料不符才有辦法求償。中途改設計造成的拆除重做費用，全由屋主吸收。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.03</span><span class="card-title">確認是否需要申請室內裝修許可證</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">依《建築法》及《建築物室內裝修管理辦法》，6 層以上集合住宅、固定隔屏超過 1.2 公尺、分間牆變更等情況，需事先申請許可，委由建築師事務所辦理約需 2 週審核，費用約 6 至 8 萬元。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">以為「住家裝潢不需要申請」偷偷施工，被鄰居檢舉後依《建築法》可處 6 至 30 萬元罰鍰，且可能被要求強制拆除。台北市鄰居檢舉率特別高，務必事先確認是否需要申請。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.04</span><span class="card-title">施工前向管委會報備，張貼施工公告</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">社區型大樓動工前需向管委會申請施工許可並張貼公告，管委會對施工時間、電梯使用、廢棄物清運通常有明確限制，違反可能被停工或罰款。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">未事先告知就開工被管委會強制停工。部分大樓限制施工時間（如早上 9 點至下午 5 點、中午禁止），可用工時縮短導致工班費用提高；未預約電梯，工班搬運建材受阻、工期延誤。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     第二章：找工班篇
+═══════════════════════════════════════════ -->
+<section class="section" id="s2">
+  <div class="section-header">
+    <div class="section-num">二</div>
+    <div class="section-title">找工班篇<span>3 個注意事項</span></div>
+  </div>
+
+  <div class="illus-row">
+    <!-- SVG: 有口碑工班 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- person head -->
+        <circle cx="40" cy="28" r="10" fill="#2e6da4"/>
+        <rect x="28" y="39" width="24" height="18" rx="6" fill="#2e6da4"/>
+        <!-- hard hat -->
+        <ellipse cx="40" cy="22" rx="13" ry="5" fill="#f5a623"/>
+        <rect x="29" y="18" width="22" height="5" rx="2.5" fill="#e8620a"/>
+        <!-- stars -->
+        <text x="18" y="64" fill="#f5a623" font-size="10" font-family="sans-serif">★★★</text>
+        <!-- badge -->
+        <circle cx="58" cy="54" r="9" fill="#1e4d7b" stroke="#f5a623" stroke-width="1.5"/>
+        <polyline points="54,54 57,57 63,51" stroke="#f5a623" stroke-width="2" fill="none"/>
+      </svg>
+      <div class="illus-label">有口碑工班</div>
+    </div>
+    <!-- SVG: 貨比三家 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- three quote cards -->
+        <rect x="10" y="25" width="22" height="30" rx="3" fill="#243447" stroke="#7aadda" stroke-width="1.5"/>
+        <rect x="29" y="20" width="22" height="35" rx="3" fill="#1e4d7b" stroke="#f5a623" stroke-width="2"/>
+        <rect x="48" y="25" width="22" height="30" rx="3" fill="#243447" stroke="#7aadda" stroke-width="1.5"/>
+        <!-- NT$ labels -->
+        <text x="14" y="44" fill="#7aadda" font-size="8" font-family="sans-serif">$$$</text>
+        <text x="33" y="42" fill="#f5a623" font-size="9" font-family="sans-serif" font-weight="bold">$$</text>
+        <text x="52" y="44" fill="#7aadda" font-size="8" font-family="sans-serif">$$$$</text>
+        <!-- arrow pointing to middle -->
+        <path d="M38 62 L40 58 L42 62" fill="#f5a623"/>
+        <line x1="40" y1="58" x2="40" y2="56" stroke="#f5a623" stroke-width="1.5"/>
+      </svg>
+      <div class="illus-label">貨比三家</div>
+    </div>
+    <!-- SVG: 三大工班配合 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- three circles connected -->
+        <circle cx="40" cy="24" r="10" fill="#2e6da4" stroke="#7aadda" stroke-width="1.5"/>
+        <circle cx="24" cy="52" r="10" fill="#1e4d7b" stroke="#f5a623" stroke-width="1.5"/>
+        <circle cx="56" cy="52" r="10" fill="#1e4d7b" stroke="#e8620a" stroke-width="1.5"/>
+        <!-- lines connecting -->
+        <line x1="32" y1="31" x2="28" y2="43" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+        <line x1="48" y1="31" x2="52" y2="43" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+        <line x1="34" y1="52" x2="46" y2="52" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+        <!-- labels -->
+        <text x="34.5" y="27" fill="white" font-size="6.5" font-family="sans-serif">水電</text>
+        <text x="18.5" y="55" fill="white" font-size="6.5" font-family="sans-serif">木工</text>
+        <text x="50.5" y="55" fill="white" font-size="6.5" font-family="sans-serif">泥作</text>
+      </svg>
+      <div class="illus-label">三大工班協作</div>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.05</span><span class="card-title">選擇有店面、有營登、有口碑的工班</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">「找對人」是自行發包成敗的關鍵。有固定店面代表有實體責任歸屬，可查核營利事業登記證與相關施工執照，出問題才有地方找人負責。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">在社群媒體找到招牌很新、照片很美但無法查證過往工程的工班，訂金一付便消失。「熟人介紹」的師傅礙於面子不敢要求合約，出問題更難處理。建議向建材行詢問「長期合作超過 10 年的師傅」，口碑最為可靠。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.06</span><span class="card-title">同工種至少貨比三家，比品質不只比價格</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">報價差異大時不能只看誰最便宜，需請各工班就「同樣施工規格與建材」報價才能真正比較。低價通常代表偷工減料或使用劣質建材，中間價通常最合理。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">見到「全屋水電工程只要 X 萬」的超低報價就心動，事後發現電管品質不足、迴路設計不當，出問題後要鑿開隱蔽工程重做，費用遠大於當初省下的差額。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.07</span><span class="card-title">水電、木工、泥作三大工班須確認彼此能配合</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">三大工班是工程核心，施工銜接最緊密。水電需在泥作封牆前完成配管，泥作需在木工進場前做好打底。工序無法協調，就會反覆打洞、重做，浪費資源。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">水電師傅打洞位置破壞泥作已完成的防水層，兩方互踢皮球不承認是自己的問題，修復費用由屋主自行吸收。各工班原本就有各自工地，不一定能配合你的排程，要提早確認檔期。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     第三章：合約簽訂篇
+═══════════════════════════════════════════ -->
+<section class="section" id="s3">
+  <div class="section-header">
+    <div class="section-num">三</div>
+    <div class="section-title">合約簽訂篇<span>4 個注意事項</span></div>
+  </div>
+
+  <div class="illus-row">
+    <!-- SVG: 書面合約 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- document -->
+        <rect x="20" y="14" width="28" height="38" rx="3" fill="#243447" stroke="#2e6da4" stroke-width="1.5"/>
+        <rect x="24" y="22" width="20" height="2.5" rx="1.25" fill="#7aadda"/>
+        <rect x="24" y="28" width="16" height="2" rx="1" fill="rgba(255,255,255,0.3)"/>
+        <rect x="24" y="33" width="18" height="2" rx="1" fill="rgba(255,255,255,0.3)"/>
+        <rect x="24" y="38" width="14" height="2" rx="1" fill="rgba(255,255,255,0.3)"/>
+        <!-- signature line -->
+        <line x1="24" y1="46" x2="44" y2="46" stroke="#f5a623" stroke-width="1"/>
+        <path d="M26 44 Q29 42 32 44 Q35 46 38 44" stroke="#f5a623" stroke-width="1.5" fill="none"/>
+        <!-- pen -->
+        <rect x="42" y="38" width="5" height="18" rx="1" transform="rotate(-35 42 38)" fill="#e8620a"/>
+        <polygon points="52,55 55,65 49,60" fill="#e8620a"/>
+      </svg>
+      <div class="illus-label">書面合約</div>
+    </div>
+    <!-- SVG: 細項報價單 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- receipt -->
+        <rect x="22" y="14" width="36" height="50" rx="2" fill="#243447" stroke="#2e6da4" stroke-width="1.5"/>
+        <!-- zigzag bottom -->
+        <path d="M22 62 L25 65 L28 62 L31 65 L34 62 L37 65 L40 62 L43 65 L46 62 L49 65 L52 62 L55 65 L58 62" fill="none" stroke="#2e6da4" stroke-width="1.5"/>
+        <!-- line items -->
+        <rect x="26" y="20" width="8" height="2" rx="1" fill="#f5a623"/>
+        <rect x="46" y="20" width="8" height="2" rx="1" fill="rgba(255,255,255,0.5)"/>
+        <rect x="26" y="26" width="20" height="1.5" rx="0.75" fill="rgba(255,255,255,0.25)"/>
+        <rect x="48" y="26" width="6" height="1.5" rx="0.75" fill="#7aadda"/>
+        <rect x="26" y="31" width="18" height="1.5" rx="0.75" fill="rgba(255,255,255,0.25)"/>
+        <rect x="48" y="31" width="6" height="1.5" rx="0.75" fill="#7aadda"/>
+        <rect x="26" y="36" width="22" height="1.5" rx="0.75" fill="rgba(255,255,255,0.25)"/>
+        <rect x="48" y="36" width="6" height="1.5" rx="0.75" fill="#7aadda"/>
+        <!-- total line -->
+        <line x1="26" y1="44" x2="54" y2="44" stroke="#f5a623" stroke-width="1"/>
+        <rect x="26" y="47" width="14" height="2.5" rx="1.25" fill="#f5a623"/>
+        <rect x="44" y="47" width="10" height="2.5" rx="1.25" fill="#e8620a"/>
+      </svg>
+      <div class="illus-label">細項報價單</div>
+    </div>
+    <!-- SVG: 工期日曆 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- calendar -->
+        <rect x="16" y="22" width="48" height="42" rx="4" fill="#243447" stroke="#2e6da4" stroke-width="1.5"/>
+        <rect x="16" y="22" width="48" height="12" rx="4" fill="#1e4d7b"/>
+        <rect x="16" y="30" width="48" height="4" fill="#1e4d7b"/>
+        <!-- pins -->
+        <circle cx="27" cy="19" r="3" fill="#f5a623"/>
+        <circle cx="53" cy="19" r="3" fill="#f5a623"/>
+        <!-- calendar text -->
+        <text x="33" y="31" fill="#7aadda" font-size="7" font-family="sans-serif" font-weight="bold">工期計畫</text>
+        <!-- days grid -->
+        <rect x="22" y="38" width="6" height="5" rx="1" fill="rgba(255,255,255,0.15)"/>
+        <rect x="30" y="38" width="6" height="5" rx="1" fill="rgba(255,255,255,0.15)"/>
+        <rect x="38" y="38" width="6" height="5" rx="1" fill="#f5a623" opacity="0.6"/>
+        <rect x="46" y="38" width="6" height="5" rx="1" fill="rgba(255,255,255,0.15)"/>
+        <rect x="54" y="38" width="6" height="5" rx="1" fill="#e8620a" opacity="0.7"/>
+        <rect x="22" y="47" width="6" height="5" rx="1" fill="rgba(255,255,255,0.15)"/>
+        <rect x="30" y="47" width="6" height="5" rx="1" fill="rgba(255,255,255,0.15)"/>
+        <rect x="38" y="47" width="14" height="5" rx="1" fill="#e8620a" opacity="0.4"/>
+        <rect x="54" y="47" width="6" height="5" rx="1" fill="rgba(255,255,255,0.15)"/>
+      </svg>
+      <div class="illus-label">工期與罰則</div>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.08</span><span class="card-title">所有細節白紙黑字寫入書面合約，絕不靠口頭承諾</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">口頭承諾在法律上幾乎無法舉證。合約應包含平面圖、立面圖、詳細報價單，明確記載施工項目、材料品牌規格、工法、尺寸、開工與完工日期。LINE 訊息也算書面，重要承諾務必文字留存截圖。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">師傅口頭說「這個包給你做」，結帳時說「你說的那個要另外計費」。口頭說的都無法算數，屋主只能吃悶虧。「順便」是裝潢現場最貴的兩個字，任何追加都要白紙黑字確認。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.09</span><span class="card-title">報價單必須細項拆分，不接受「一式計價」的模糊報價</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">報價單應逐項列出品項名稱、數量、單位、單價、採用品牌與型號，並附設計圖。若只寫「水電工程一式：NT$80,000」，根本無從查核施工內容，驗收時也無法對照是否確實完成。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">完工後發現開關插座比說好的少裝幾個、管線材質降等，卻因報價單沒有明細無從追究。「一式計價」讓事後追加費用毫無依據，師傅說要加多少就加多少，驗收時也不知道哪些項目算完成。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.10</span><span class="card-title">合約必須明定工期，並設立延誤罰則</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">工期延誤是自行發包最常見的痛苦來源，每多一天就多一天生活不便與可能的租屋費用。合約應明確寫入各階段完成日期與延誤罰則，通常以每日罰款總工程款千分之一計算。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">師傅說「差不多下個月底完工」，結果拖了 3 個月。某工班因其他工地延誤無法進場，整個工序卡住，卻沒有合約條文可以約束。工期拖延期間若仍在租屋，多付的租金無法向任何工班求償。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.11</span><span class="card-title">追加工程必須以書面簽字確認才能動工</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">施工過程中常出現追加項目，沒有書面確認就允許動工，追加費用完全由廠商說了算。每一筆追加都應填寫「工程變更單」，載明項目、單價、工時，雙方簽名確認。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">師傅說「這個順便幫你做一下，不貴」，結帳時一堆口頭追加疊加，費用超出預算 30% 至 50%。屋主說沒有答應，師傅說有口頭說過，各說各話，最終只能吃悶虧。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     第四章：付款策略篇
+═══════════════════════════════════════════ -->
+<section class="section" id="s4">
+  <div class="section-header">
+    <div class="section-num">四</div>
+    <div class="section-title">付款策略篇<span>2 個注意事項</span></div>
+  </div>
+
+  <div class="illus-row">
+    <!-- SVG: 分期付款 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- progress bar -->
+        <rect x="14" y="35" width="52" height="10" rx="5" fill="#243447" stroke="#2e6da4" stroke-width="1"/>
+        <rect x="14" y="35" width="26" height="10" rx="5" fill="#2e6da4"/>
+        <!-- segments -->
+        <rect x="25" y="35" width="1.5" height="10" fill="rgba(0,0,0,0.3)"/>
+        <rect x="35" y="35" width="1.5" height="10" fill="rgba(0,0,0,0.3)"/>
+        <rect x="52" y="35" width="1.5" height="10" fill="rgba(0,0,0,0.15)"/>
+        <!-- labels -->
+        <text x="15" y="54" fill="#7aadda" font-size="6" font-family="sans-serif">10%</text>
+        <text x="27" y="54" fill="#7aadda" font-size="6" font-family="sans-serif">20%</text>
+        <text x="37" y="54" fill="rgba(255,255,255,0.4)" font-size="6" font-family="sans-serif">中期</text>
+        <text x="53" y="54" fill="#e8620a" font-size="6" font-family="sans-serif">尾款</text>
+        <!-- coin stack -->
+        <ellipse cx="40" cy="22" rx="8" ry="3" fill="#f5a623"/>
+        <rect x="32" y="19" width="16" height="3" fill="#e8a800"/>
+        <ellipse cx="40" cy="19" rx="8" ry="3" fill="#f5a623"/>
+        <rect x="32" y="16" width="16" height="3" fill="#e8a800"/>
+        <ellipse cx="40" cy="16" rx="8" ry="3" fill="#f5a623"/>
+      </svg>
+      <div class="illus-label">分期付款節奏</div>
+    </div>
+    <!-- SVG: 法律天秤 訂金vs預付款 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- gavel -->
+        <rect x="30" y="38" width="32" height="10" rx="4" transform="rotate(-40 30 38)" fill="#2e6da4"/>
+        <rect x="44" y="22" width="10" height="22" rx="3" transform="rotate(-40 44 22)" fill="#1e4d7b" stroke="#7aadda" stroke-width="1"/>
+        <!-- shield -->
+        <path d="M40 55 L28 48 L28 38 Q28 34 40 32 Q52 34 52 38 L52 48 Z" fill="#1e4d7b" stroke="#f5a623" stroke-width="1.5"/>
+        <text x="35" y="46" fill="#f5a623" font-size="9" font-family="sans-serif" font-weight="bold">法</text>
+      </svg>
+      <div class="illus-label">法律保障意識</div>
+    </div>
+    <!-- SVG: 尾款保留 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- safe/lock -->
+        <rect x="20" y="24" width="40" height="34" rx="5" fill="#243447" stroke="#2e6da4" stroke-width="2"/>
+        <circle cx="40" cy="41" r="8" fill="#1e4d7b" stroke="#f5a623" stroke-width="1.5"/>
+        <circle cx="40" cy="41" r="3" fill="#f5a623"/>
+        <rect x="39" y="44" width="2" height="6" rx="1" fill="#f5a623"/>
+        <!-- handle -->
+        <rect x="55" y="37" width="6" height="8" rx="3" fill="#e8620a"/>
+        <!-- label -->
+        <text x="26" y="32" fill="#7aadda" font-size="7" font-family="sans-serif">尾款保留</text>
+      </svg>
+      <div class="illus-label">尾款保留策略</div>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.12</span><span class="card-title">訂金不超過工程款四分之一，尾款驗收後再付</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">付款節奏是保障工程品質的最重要工具。建議分期節奏：簽約 10%、開工 20%、工程中期款視進度分批支付，<strong>尾款至少保留 10% 至 20%</strong>，待全部工項驗收合格再付清。尾款是屋主最後的談判籌碼。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">因信任師傅或被催付款，一口氣付了七成以上，之後工班進度開始拖延、品質明顯下滑。籌碼一旦放棄，工班改善意願大幅降低，屋主完全沒有談判空間。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.13</span><span class="card-title">搞清楚「訂金」與「預付款」的法律差異</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text"><strong>訂金</strong>在法律上具有違約沒收效力，屋主反悔可能無法討回；<strong>預付款</strong>則是單純沖抵工程款，工程未履約可要求返還。合約中必須明確寫明屬於哪一種，金額較大時建議請律師審閱合約再簽。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">屋主以為付的是預付款，合約卻寫訂金，臨時因故取消時被依約沒收，求償無門。部分廠商刻意用模糊字眼混淆，簽約前務必逐字確認每一個條款。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     第五章：工程管理篇
+═══════════════════════════════════════════ -->
+<section class="section" id="s5">
+  <div class="section-header">
+    <div class="section-num">五</div>
+    <div class="section-title">工程管理篇<span>3 個注意事項</span></div>
+  </div>
+
+  <div class="illus-row">
+    <!-- SVG: 施工順序流程 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- flow steps -->
+        <rect x="12" y="19" width="14" height="8" rx="2" fill="#2e6da4"/>
+        <text x="13.5" y="25.5" fill="white" font-size="5" font-family="sans-serif">拆除</text>
+        <polygon points="27,23 31,23 29,26 27,23" fill="#f5a623"/>
+        <rect x="32" y="19" width="14" height="8" rx="2" fill="#2e6da4"/>
+        <text x="33.5" y="25.5" fill="white" font-size="5" font-family="sans-serif">水電</text>
+        <polygon points="47,23 51,23 49,26 47,23" fill="#f5a623"/>
+        <rect x="52" y="19" width="14" height="8" rx="2" fill="#2e6da4"/>
+        <text x="53.5" y="25.5" fill="white" font-size="5" font-family="sans-serif">泥作</text>
+        <!-- second row -->
+        <line x1="59" y1="27" x2="59" y2="33" stroke="#f5a623" stroke-width="1.5"/>
+        <polygon points="56,33 59,37 62,33" fill="#f5a623"/>
+        <rect x="52" y="37" width="14" height="8" rx="2" fill="#1e4d7b"/>
+        <text x="53.5" y="43.5" fill="white" font-size="5" font-family="sans-serif">木作</text>
+        <polygon points="51,41 47,41 49,44 51,41" fill="#f5a623"/>
+        <rect x="32" y="37" width="14" height="8" rx="2" fill="#1e4d7b"/>
+        <text x="33.5" y="43.5" fill="white" font-size="5" font-family="sans-serif">油漆</text>
+        <polygon points="31,41 27,41 29,44 31,41" fill="#f5a623"/>
+        <rect x="12" y="37" width="14" height="8" rx="2" fill="#1e4d7b"/>
+        <text x="13.5" y="43.5" fill="white" font-size="5" font-family="sans-serif">地板</text>
+        <!-- third row -->
+        <line x1="19" y1="45" x2="19" y2="51" stroke="#f5a623" stroke-width="1.5"/>
+        <polygon points="16,51 19,55 22,51" fill="#f5a623"/>
+        <rect x="12" y="55" width="56" height="8" rx="2" fill="#e8620a"/>
+        <text x="25.5" y="61.5" fill="white" font-size="5.5" font-family="sans-serif">家具清潔完工</text>
+      </svg>
+      <div class="illus-label">施工順序流程</div>
+    </div>
+    <!-- SVG: 監工放大鏡 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- wall with pipes -->
+        <rect x="16" y="24" width="48" height="32" rx="2" fill="#243447" stroke="#2e6da4" stroke-width="1.5"/>
+        <rect x="16" y="42" width="48" height="14" rx="0" fill="#1e2d3f" opacity="0.5"/>
+        <!-- pipes inside wall -->
+        <rect x="22" y="28" width="4" height="20" rx="2" fill="#7aadda" opacity="0.6"/>
+        <rect x="30" y="28" width="4" height="20" rx="2" fill="#7aadda" opacity="0.6"/>
+        <circle cx="24" cy="30" r="3" fill="none" stroke="#f5a623" stroke-width="1.5"/>
+        <!-- magnifier -->
+        <circle cx="54" cy="30" r="11" fill="none" stroke="#f5a623" stroke-width="2.5"/>
+        <circle cx="54" cy="30" r="11" fill="rgba(245,166,35,0.08)"/>
+        <line x1="46" y1="39" x2="38" y2="50" stroke="#f5a623" stroke-width="3" stroke-linecap="round"/>
+        <!-- search highlight -->
+        <circle cx="54" cy="30" r="5" fill="rgba(245,166,35,0.25)"/>
+      </svg>
+      <div class="illus-label">隱蔽工程監工</div>
+    </div>
+    <!-- SVG: 甘特圖 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- gantt chart -->
+        <rect x="14" y="16" width="52" height="48" rx="3" fill="#243447"/>
+        <!-- Y labels -->
+        <rect x="14" y="26" width="14" height="5" rx="1" fill="rgba(255,255,255,0.1)"/>
+        <rect x="14" y="34" width="14" height="5" rx="1" fill="rgba(255,255,255,0.1)"/>
+        <rect x="14" y="42" width="14" height="5" rx="1" fill="rgba(255,255,255,0.1)"/>
+        <rect x="14" y="50" width="14" height="5" rx="1" fill="rgba(255,255,255,0.1)"/>
+        <!-- bars -->
+        <rect x="30" y="26" width="18" height="5" rx="1" fill="#2e6da4"/>
+        <rect x="32" y="34" width="24" height="5" rx="1" fill="#1e4d7b"/>
+        <rect x="42" y="42" width="20" height="5" rx="1" fill="#2e6da4"/>
+        <rect x="50" y="50" width="12" height="5" rx="1" fill="#e8620a"/>
+        <!-- today line -->
+        <line x1="45" y1="22" x2="45" y2="60" stroke="#f5a623" stroke-width="1.5" stroke-dasharray="3,2"/>
+        <text x="43" y="21" fill="#f5a623" font-size="5.5" font-family="sans-serif">今</text>
+      </svg>
+      <div class="illus-label">工期進度追蹤</div>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.14</span><span class="card-title">嚴格遵守施工順序，順序錯了就要拆掉重來</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">正確施工順序：<strong>拆除 → 水電配管 → 泥作 → 木作 → 油漆 → 系統櫃/地板 → 家具清潔</strong>。這個順序有工程邏輯，不能任意顛倒，否則後一道工序會破壞前一道工序的成果。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">油漆做完才請木工進場，木工施工的粉塵和碰撞把牆面弄髒，必須重新補漆，費用雙倍。地板鋪完後才進行水電改管，新地板被敲破重鋪。工班各自安排進場順序，不熟悉整體流程的屋主很難察覺問題。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.15</span><span class="card-title">必須親自在場監工，尤其是隱蔽工程進行時</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">水電配管、防水層施工、輕隔間封板前這些「封起來就看不到」的隱蔽工程，屋主一定要到場確認工法和材料是否符合合約。封起來後出問題就要鑿開重做，費時費力費錢。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">水電師傅用規格較低的電線（如 2.0mm² 卻說是 2.5mm²）。防水工程只做一道卻收兩道費用。沒人在現場監看時偷工減料，封牆之後難以舉證，出問題只能自行吸收，且修繕費用通常是原工程的 3 至 5 倍。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.16</span><span class="card-title">製作工期進度表，每日追蹤各工班狀況</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">自行發包需要自己協調多個工班的進出時間，若無進度表，容易出現工班撞期或空窗浪費。善用甘特圖或試算表，明確標記每個工班的進場與退場時間。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">工程原定兩個月，因各工班進出時間撞期或空窗，實際拖到四個月。兩個工班都說在等對方，沒有人推進工程。若仍在租屋則多付兩個月租金，所有損失由屋主一人承擔。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     第六章：建材與驗收篇
+═══════════════════════════════════════════ -->
+<section class="section" id="s6">
+  <div class="section-header">
+    <div class="section-num">六</div>
+    <div class="section-title">建材與驗收篇<span>3 個注意事項</span></div>
+  </div>
+
+  <div class="illus-row">
+    <!-- SVG: 建材規格 木板 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- wood layers -->
+        <rect x="14" y="30" width="52" height="8" rx="1" fill="#8B6914" stroke="#f5a623" stroke-width="1"/>
+        <rect x="14" y="38" width="52" height="6" rx="1" fill="#6B5010" opacity="0.8"/>
+        <rect x="14" y="44" width="52" height="8" rx="1" fill="#8B6914" stroke="#f5a623" stroke-width="1"/>
+        <!-- grain lines -->
+        <line x1="20" y1="30" x2="20" y2="52" stroke="rgba(0,0,0,0.2)" stroke-width="1"/>
+        <line x1="30" y1="30" x2="30" y2="52" stroke="rgba(0,0,0,0.2)" stroke-width="1"/>
+        <line x1="45" y1="30" x2="45" y2="52" stroke="rgba(0,0,0,0.2)" stroke-width="1"/>
+        <line x1="60" y1="30" x2="60" y2="52" stroke="rgba(0,0,0,0.2)" stroke-width="1"/>
+        <!-- tag -->
+        <rect x="44" y="16" width="22" height="12" rx="2" fill="#1e4d7b" stroke="#f5a623" stroke-width="1"/>
+        <text x="47" y="24" fill="#f5a623" font-size="7" font-family="sans-serif" font-weight="bold">E1級</text>
+        <line x1="44" y1="22" x2="38" y2="30" stroke="#f5a623" stroke-width="1" stroke-dasharray="2,2"/>
+        <!-- measurement arrow -->
+        <line x1="14" y1="58" x2="66" y2="58" stroke="#7aadda" stroke-width="1"/>
+        <polygon points="14,56 10,58 14,60" fill="#7aadda"/>
+        <polygon points="66,56 70,58 66,60" fill="#7aadda"/>
+        <text x="34" y="65" fill="#7aadda" font-size="6" font-family="sans-serif">規格確認</text>
+      </svg>
+      <div class="illus-label">建材規格確認</div>
+    </div>
+    <!-- SVG: 防水試水 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- bathtub shape -->
+        <rect x="16" y="36" width="48" height="28" rx="4" fill="#243447" stroke="#2e6da4" stroke-width="1.5"/>
+        <!-- water -->
+        <rect x="18" y="44" width="44" height="18" rx="2" fill="#1e4d7b" opacity="0.8"/>
+        <path d="M18 46 Q27 43 36 46 Q45 49 54 46 Q60 44 62 46" stroke="#7aadda" stroke-width="1.5" fill="none" opacity="0.6"/>
+        <!-- water drops -->
+        <path d="M35 22 Q35 26 31 28 Q27 26 27 22 Q27 18 31 16 Q35 18 35 22Z" fill="#7aadda" opacity="0.8"/>
+        <path d="M53 26 Q53 29 50 31 Q47 29 47 26 Q47 23 50 21 Q53 23 53 26Z" fill="#7aadda" opacity="0.6"/>
+        <!-- 24h timer -->
+        <circle cx="55" cy="52" r="8" fill="#e8620a"/>
+        <text x="50" y="55.5" fill="white" font-size="7" font-family="sans-serif" font-weight="bold">24h</text>
+      </svg>
+      <div class="illus-label">防水試水測試</div>
+    </div>
+    <!-- SVG: 驗收清單 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- checklist -->
+        <rect x="18" y="16" width="44" height="52" rx="3" fill="#243447" stroke="#2e6da4" stroke-width="1.5"/>
+        <!-- items -->
+        <rect x="24" y="26" width="6" height="6" rx="1.5" fill="#2e6da4"/>
+        <polyline points="25,29 27,31 30,27" stroke="white" stroke-width="1.5" fill="none"/>
+        <rect x="33" y="27" width="22" height="4" rx="2" fill="rgba(255,255,255,0.3)"/>
+        <rect x="24" y="36" width="6" height="6" rx="1.5" fill="#2e6da4"/>
+        <polyline points="25,39 27,41 30,37" stroke="white" stroke-width="1.5" fill="none"/>
+        <rect x="33" y="37" width="18" height="4" rx="2" fill="rgba(255,255,255,0.3)"/>
+        <rect x="24" y="46" width="6" height="6" rx="1.5" fill="#e8620a"/>
+        <line x1="26" y1="49" x2="28" y2="51" stroke="white" stroke-width="1.5"/>
+        <line x1="28" y1="47" x2="26" y2="49" stroke="white" stroke-width="1.5"/>
+        <line x1="28" y1="47" x2="30" y2="49" stroke="white" stroke-width="1.5"/>
+        <rect x="33" y="47" width="24" height="4" rx="2" fill="#e8620a" opacity="0.5"/>
+        <!-- stage badge -->
+        <rect x="24" y="56" width="32" height="7" rx="3" fill="#f5a623"/>
+        <text x="29" y="62" fill="#1b2d3f" font-size="6" font-family="sans-serif" font-weight="bold">分階段驗收</text>
+      </svg>
+      <div class="illus-label">分階段驗收</div>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.17</span><span class="card-title">認識基本建材規格，合約中明訂品牌與型號</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">若合約只寫「木芯板」而沒有寫等級，廠商就有空間使用劣質材料。建議熟悉：木作板材等級（E1 甲醛含量較低）、電線線徑（2.5mm²）、水管材質（PPR 管或不鏽鋼管）。保留材料包裝作為驗收依據。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">廚具木作使用 F3 板材（甲醛含量較高）而非合約約定的 E1 板材，屋主完全不知道。孩童長期暴露在甲醛超標環境，健康受損。此類替換在施工時難以察覺，必須在合約中寫清楚品牌型號才有依據查核。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.18</span><span class="card-title">防水工程務必完成試水測試，才能進行後續工程</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">浴室、廚房、陽台等濕區的防水施工是最容易引發長期糾紛的工項。正確做法：泥作打底 → 隔天施作防水 → 隔天進行<strong>蓄水 24 至 48 小時試水測試</strong> → 確認無滲漏才能貼磚。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">師傅為趕工程進度跳過試水直接貼磚，入住後數月才出現漏水問題。事後工班推卸「是樓上漏的」或「是外牆問題」，難以舉證。修復需要敲除所有磁磚重做，費用通常是原防水工程的 3 至 5 倍，且可能還要賠償樓下鄰居。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.19</span><span class="card-title">分階段逐工項驗收，驗收後才付該期工程款</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">不要等到全部完工才一次驗收，應在每個工程階段完成時逐項確認。驗收時對照合約報價單一項一項打勾，並<strong>拍照留存</strong>作為日後舉證依據。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">全部完工後才驗收，此時已付出大半款項，工班改善意願大幅降低。多個工種的問題累積在一起，各工班互踢皮球，責任難以釐清。沒有照片紀錄，事後無法舉證某項目確實未完成或施工不良。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     第七章：收尾與保障篇
+═══════════════════════════════════════════ -->
+<section class="section" id="s7">
+  <div class="section-header">
+    <div class="section-num">七</div>
+    <div class="section-title">收尾與保障篇<span>1 個注意事項</span></div>
+  </div>
+
+  <div class="illus-row">
+    <!-- SVG: 保固盾牌 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <path d="M40 14 L58 22 L58 44 Q58 58 40 66 Q22 58 22 44 L22 22 Z" fill="#1e4d7b" stroke="#f5a623" stroke-width="2"/>
+        <path d="M40 20 L54 27 L54 44 Q54 55 40 62 Q26 55 26 44 L26 27 Z" fill="#243447"/>
+        <polyline points="32,40 37,46 50,32" stroke="#f5a623" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <text x="30" y="58" fill="rgba(255,255,255,0.4)" font-size="5.5" font-family="sans-serif">保固 1-2年</text>
+      </svg>
+      <div class="illus-label">保固條款</div>
+    </div>
+    <!-- SVG: 通訊紀錄 LINE -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- phone -->
+        <rect x="26" y="16" width="28" height="48" rx="5" fill="#243447" stroke="#2e6da4" stroke-width="1.5"/>
+        <circle cx="40" cy="58" r="3" fill="rgba(255,255,255,0.2)"/>
+        <!-- chat bubbles -->
+        <rect x="30" y="24" width="16" height="7" rx="3.5" fill="#2e6da4"/>
+        <rect x="32" y="34" width="18" height="7" rx="3.5" fill="#1e4d7b" stroke="#7aadda" stroke-width="1"/>
+        <rect x="30" y="44" width="14" height="7" rx="3.5" fill="#2e6da4"/>
+        <!-- checkmarks -->
+        <text x="43" y="30" fill="rgba(255,255,255,0.6)" font-size="6" font-family="sans-serif">✓✓</text>
+      </svg>
+      <div class="illus-label">書面通訊留存</div>
+    </div>
+    <!-- SVG: 申訴管道 -->
+    <div class="illus-card">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" fill="#1b2d3f"/>
+        <!-- megaphone -->
+        <polygon points="24,34 24,46 36,46 52,54 52,26 36,34" fill="#2e6da4" stroke="#7aadda" stroke-width="1.5"/>
+        <rect x="22" y="34" width="14" height="12" rx="2" fill="#1e4d7b" stroke="#7aadda" stroke-width="1"/>
+        <!-- sound waves -->
+        <path d="M56 32 Q62 40 56 48" stroke="#f5a623" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M60 28 Q68 40 60 52" stroke="#f5a623" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.5"/>
+        <!-- DQPA badge -->
+        <rect x="20" y="54" width="40" height="12" rx="4" fill="#e8620a"/>
+        <text x="26" y="63" fill="white" font-size="7" font-family="sans-serif" font-weight="bold">申訴管道</text>
+      </svg>
+      <div class="illus-label">申訴與求償</div>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-header"><span class="card-num">NO.20</span><span class="card-title">保留完工後的通訊紀錄，並確認保固條款</span></div>
+      <div class="card-body">
+        <div class="reason-block">
+          <div class="reason-label">為什麼要注意</div>
+          <div class="reason-text">完工後的維修和保固問題是最常出現糾紛的時期。合約中必須明訂：<strong>保固期限（通常 1 至 2 年）、保固範圍、維修聯繫人、違約求償方式</strong>。日常溝通應使用 LINE 或 Email 等書面方式，重要協議務必文字化留存截圖。若發生糾紛，可向<strong>住宅消保會（DQPA）</strong>申訴，多數案件可在此層面解決而不需走法院。</div>
+        </div>
+        <div class="warn-block">
+          <div class="warn-label">常見雷點</div>
+          <div class="warn-text">工班說「完工後一年內有問題我負責」，合約沒有白紙黑字，事後維修被各種理由推拒。師傅人間蒸發，電話不接、LINE 不回，無法聯繫。完工後立即整理所有通訊紀錄並備份，是保障自身權益的最後一道防線。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <strong>裝潢自行發包 20 大注意事項</strong> &nbsp;｜&nbsp; 資訊整理參考用途，實際法規請以主管機關公告為準。重要合約建議請律師協助審閱。
+  <br><br>更新日期：2026-03-31
+</footer>
+
+<script>
+  // Scroll reveal
+  const sections = document.querySelectorAll('.section');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  sections.forEach(s => observer.observe(s));
+
+  // Nav active state
+  const navLinks = document.querySelectorAll('nav a');
+  const sectionEls = document.querySelectorAll('.section[id]');
+  const navObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        navLinks.forEach(l => l.style.color = '');
+        const active = document.querySelector(`nav a[href="#${e.target.id}"]`);
+        if (active) active.style.color = '#f5a623';
+      }
+    });
+  }, { threshold: 0.3 });
+  sectionEls.forEach(s => navObserver.observe(s));
+</script>
+</body>
+</html>
